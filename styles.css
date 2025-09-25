@@ -59,22 +59,16 @@ main {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 100px 70px 70px 70px;
+  padding: 50px 70px 70px 70px;
 }
 
 .left {
   flex: 1;
-}
-.left p {
-  margin: 20px 0;
-  color: #111;
-  line-height: 1.6;
-}
-.left p {
   color: #111;
 }
 .left h2 {
   font-size: 60px;
+  font-family: "Roboto", sans-serif;
   font-weight: 400;
   color: black;
 }
@@ -84,13 +78,14 @@ main {
   max-width: 600px;
   font-weight: 700;
 }
-
 .left p {
   margin: 20px 0;
-  color: white;
-  line-height: 1.6;
+  color: black;
+  font-family: "Roboto", sans-serif;
+  line-height: 1.97;
+  font-size: 18px;
+  letter-spacing: 0;
 }
-
 .buttons {
   margin-top: 30px;
 }
@@ -104,12 +99,12 @@ main {
 }
 
 .right img {
-  width: 800px;
+  width: 1000px;
   height: auto;
 }
 .scroll {
   text-align: center;
-  margin: 50px 0;
+  margin: 35px 0;
 }
 
 .scroll p {
